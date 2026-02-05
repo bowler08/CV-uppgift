@@ -1,0 +1,67 @@
+/* Stor box överst på sidan */
+.stor_box{
+background-color: rgb(190, 100, 232);
+width: 70%;
+height: 50px;
+display: flex;
+justify-content: flex-end;
+align-items: center;
+margin: 170px;
+margin-top: 5px;
+border-radius: 10px;
+}
+/* Menyalternativ inuti stor_box */
+#menyval{
+margin: 10px;
+display: flex;
+justify-content: flex-end;
+align-items: center;
+}
+/* Rubrik CV */
+.rubrik{
+margin: 180px;
+margin-top: -225px;
+}
+/* CV container */
+#cv{
+display: flex;
+justify-content: center;
+margin-top: -220px;
+}
+/* cv boxen (namn, mail, nummer) */
+.cv_box{
+position: absolute;
+top: 20%;
+left: 41%;
+width: 250px;
+height: 300px;
+background-color: rgb(190, 100, 232);
+border: 2px black solid;
+}
+/* Vita rutorna för namn, mail, nummer */
+.innehall {
+padding: 5px;  
+}
+ /* Skicka in boxen */ 
+.rad {
+display: flex;   
+margin-bottom: 20px;
+}
+/* mellanrummen för vita boxerna */  
+.rad p {
+width: 80px;     
+margin: 0;
+font-weight: bold; /* tjockare text */
+}
+ /* storleken på vita boxerna */ 
+.rad input {
+width: 200px;    
+padding: 6px;
+}
+/* Skicka in knappen */ 
+button {
+margin-top: 70px;
+width: 100%;
+padding: 10px;
+font-size: 30px;
+}

@@ -1,0 +1,58 @@
+/* Stora boxen överst på sidan */
+.stor_box{
+    background-color: rgb(103, 205, 245);
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: flex-end;
+}
+/* Menyalternativ inuti stor_box */
+#menyval{
+    margin: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+/* Rubrik fritid */
+#Rubrik{
+margin: 550px;
+margin-top: -40px;
+display: flex;
+justify-content: center;
+}
+/* Rubrik för CV */
+#CV_rubrik{
+margin: 50px;
+margin-top: -578px;
+}
+/* Container för intresse/hobby-boxar */
+.it_box{
+display: flex;
+justify-content: space-around;
+
+}
+/* Intresse box */
+#Intresse{
+width: 300px;
+height: 400px;
+gap: 50px;
+background-color: rgb(103, 205, 245);
+border-radius: 2px;
+}
+/* Hobby-box */
+#Hobby{
+width: 300px;
+height: 400px;
+background-color: rgb(103, 205, 245);
+border-radius: 2px;
+}
+/* Underrubrik för Hobby */
+#hobby_underrubrik{
+margin: 910px;
+margin-top: -425px;
+}
+/* Underrubrik för Intresse */
+#intresse_underrubrik{
+margin: 280px;
+margin-top: -930px;
+}

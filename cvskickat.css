@@ -1,0 +1,47 @@
+/* Stor box överst på sidan */
+.stor_box{
+background-color: rgb(190, 100, 232);
+width: 70%;
+height: 50px;
+display: flex;
+justify-content: flex-end;
+align-items: center;
+margin: 170px;
+margin-top: 5px;
+border-radius: 10px;
+}
+/* Menyalternativ inuti stor_box */ 
+#menyval{
+margin: 10px;
+display: flex;
+justify-content: flex-end;
+align-items: center;
+}
+/* Hem */
+#Rubrik{
+margin: 180px;
+margin-top: -225px;
+}
+/* CV rubrik */
+#cv{
+display: flex;
+justify-content: center;
+margin-top: -222px;
+}
+/* Storleken  på "skickat in" */
+.cv_skicka{
+width: 500px;
+height: 100px;
+display: flex;
+justify-content: center;
+position: absolute;
+left: 30%;
+top: 40%;
+background-color: rgb(190, 100, 232);
+border-radius: 15px;
+border: 3px black solid;
+}
+/*Positionering på "skickat in" */
+#Skickain{
+margin-top: 36px;
+}

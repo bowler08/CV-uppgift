@@ -1,0 +1,79 @@
+/* Ljusblå rektangel, position */ 
+body{ 
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+/* stor bakgrundsrektangel */
+}
+.rektangle1{
+background-color: plum; 
+width: 80%; 
+height: 50px;
+border-radius: 13px;
+display:flex ;
+justify-content: space-around;
+}
+/* mindre rektangel ovanpå rektangle */
+.rektangle2{
+background-color: rgb(95, 146, 228); 
+width: 60%; 
+height: 42px;
+border-radius: 7px;
+display:flex ;
+justify-content: center;
+align-items: center;
+margin-top: -163px;
+}
+/* Container för de 3 kvadraterna */
+.rektangle3{
+    display:flex;
+    justify-content:center;
+}
+/* Om mig */
+.rek1{
+    background-color: rgb(20, 95, 235);
+    width:200px;
+    height:200px;
+    margin:20px;
+    border-radius: 5px;
+    margin-top: -240;
+    text-align: center;
+}
+/* skola */
+.rek2{
+    background-color: rgb(20, 95, 235);
+    width:200px;
+    height:200px;
+    margin:20px;
+    border-radius: 5px;
+    margin-top: -240;
+    text-align: center;
+}
+/* Fritid */
+.rek3{
+    background-color: rgb(20, 95, 235);
+    width:200px;
+    height:200px;
+    margin:20px;
+    border-radius: 5px;
+    margin-top: -240;
+    text-align: center;
+}
+
+/* CV's position */
+#text1{
+    align-self: center;
+}
+/* Hem position */
+#text2{
+    align-self: center;
+    text-align: center;
+}
+
+
+
+
+
+
+

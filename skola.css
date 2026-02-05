@@ -1,0 +1,89 @@
+/* Stora boxen överst på sidan */
+.stor_box{
+background-color: rgb(103, 205, 245);
+width: 100%;
+height: 50px;
+display: flex;
+justify-content: flex-end;
+}
+/* Menyalternativ inuti stor_box */
+#menyval{
+margin: 10px;
+display: flex;
+justify-content: flex-end;
+align-items: center;
+}
+/* Ruta för skola/utbildning */
+.Skolan{
+width: 460px;
+height: 40px;
+background-color: lightgrey;
+position: absolute;
+top: 12%;
+left: 32%;
+border-radius: 15px;
+}
+/* positionering på NTI's adress */
+#NTI{
+margin: 82px;
+margin-top: 11px;
+}
+/* Container med två stora boxar */
+.tvåstorbox{
+display: flex;
+justify-content: space-around;
+margin-top: 138px;
+}
+/* Kursruta */
+#Kurs{
+width: 250px;
+height: 250px;
+gap: 50px;
+background-color: rgb(131, 226, 232);
+border-radius: 10px;
+border: 2px solid black;
+}
+/* Utbildningsruta */
+#Utbildning{
+width: 250px;
+height: 250px ;
+background-color: rgb(131, 226, 232);
+border-radius: 10px;
+border: 2px solid black;
+}
+/* Tabell */
+#tabell{
+margin: 85px;
+margin-top: 25px;
+line-height: 2.0;
+}
+/* Tabell kanter */
+.table,th,td{
+border-style: groove;
+}
+/* Rubrik för CV */
+#Cv_rubrik{
+margin: 10px;
+margin-top: -446px;
+}
+/* Rubrik för skola */
+#skola_rub{
+margin: 600px;
+margin-top: -46px;
+}
+/* Text för utbildning */
+#text_utbildning{
+margin: 2px;
+margin-top: 16px;
+}
+/* Rubrik för kurs */
+#kurs_rub{
+margin: 280px;
+margin-top: -475px;
+}
+/* Rubrik för utbildning */
+#utbildning_rub{
+position: absolute;
+top: 151px;
+left: 906px;
+}
